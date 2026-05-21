@@ -26,8 +26,8 @@ const AboutStartupProject = () => {
                                     <i>01</i>
                                 </div>
                                 <div className="tp-work-content">
-                                    <h4 className="tp-work-title">User Research</h4>
-                                    <p>We listen stories of user to understand pain points and give a rough <br /> estimate about cost and time-frame</p>
+                                    <h4 className="tp-work-title">Consultation</h4>
+                                    <p>We listen stories of user to understand pain points and give a rough estimate about cost and time-frame.</p>
                                 </div>
                             </div>
                             <div className="tp-work-item about-us-3-bg tp-panel-pin mb-15">
@@ -36,8 +36,8 @@ const AboutStartupProject = () => {
                                     <i>02</i>
                                 </div>
                                 <div className="tp-work-content">
-                                    <h4 className="tp-work-title">Define Problems</h4>
-                                    <p>We listen stories of user to understand pain points and give a rough <br /> estimate about cost and time-frame</p>
+                                    <h4 className="tp-work-title">Planning</h4>
+                                    <p>Our experts plan the project by selecting the right materials, systems, and technologies for efficient execution.</p>
                                 </div>
                             </div>
                             <div className="tp-work-item about-us-3-bg tp-panel-pin mb-15">
@@ -46,8 +46,8 @@ const AboutStartupProject = () => {
                                     <i>03</i>
                                 </div>
                                 <div className="tp-work-content">
-                                    <h4 className="tp-work-title">Design & Prototype</h4>
-                                    <p>We listen stories of user to understand pain points and give a rough <br /> estimate about cost and time-frame</p>
+                                    <h4 className="tp-work-title">Supply & Implementation</h4>
+                                    <p>We deliver high-quality products and services through our specialized divisions with reliable project support.</p>
                                 </div>
                             </div>
                             <div className="tp-work-item about-us-3-bg tp-panel-pin mb-15">
@@ -56,8 +56,8 @@ const AboutStartupProject = () => {
                                     <i>04</i>
                                 </div>
                                 <div className="tp-work-content">
-                                    <h4 className="tp-work-title">Evaluation & Testing</h4>
-                                    <p>We listen stories of user to understand pain points and give a rough <br /> estimate about cost and time-frame</p>
+                                    <h4 className="tp-work-title">Support & Maintenance</h4>
+                                    <p>Our team ensures long-term reliability through continuous support, maintenance services, and technical assistance.</p>
                                 </div>
                             </div>
                         </div>

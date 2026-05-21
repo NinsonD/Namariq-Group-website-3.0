@@ -82,40 +82,37 @@ const servicesData: servicesDT[] = [
     },
     {
         id: 6,
-        title: "Social Marketing",
+        title: "Building Materials",
         description: "We immerse ourselves in your issues and we put our knowledge and expertise at your service",
         link: "/service-details-light",
     },
     {
         id: 7,
-        title: "Content Marketing",
+        title: "Skyline Décor",
         description: "We immerse ourselves in your issues and we put our knowledge and expertise at your service",
         link: "/service-details-light",
     },
     {
         id: 8,
-        title: "Email Marketing",
+        title: "Insulation Division",
         description: "We immerse ourselves in your issues and we put our knowledge and expertise at your service",
         link: "/service-details-light",
     },
     //Home two services data end
     {
         id: 9,
-        title: "Branding",
-        categories: ["Logo design", "Brand Guidelines", "Visual Identity", "Custom Emails", "Presentations"],
-        link: "/service-details-2-light",
+        title: "Pump Division",
+        link: "/service-details-light",
     },
     {
         id: 10,
-        title: "Identity",
-        categories: ["Logo design", "Brand Guidelines", "Visual Identity", "Custom Emails", "Presentations"],
-        link: "/service-details-2-light",
+        title: "Carewell Clinics",
+        link: "/service-details-light",
     },
     {
         id: 11,
-        title: "Impact",
-        categories: ["Logo design", "Brand Guidelines", "Visual Identity", "Custom Emails", "Presentations"],
-        link: "/service-details-2-light",
+        title: "IT Solutions",
+        link: "/service-details-light",
     },
     // home five design agency light data start
     {

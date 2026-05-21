@@ -33,8 +33,8 @@ const ServiceDetailsTwoMain = () => {
                                 <ServiceOverview />
                                 <ServiceSolutionTwo />
                                 <ServiceThumb />
-                                <ServiceDetailsTwoProcess />
-                                <ServiceDetailsTwoPrice />
+                                {/* <ServiceDetailsTwoProcess /> */}
+                                {/* <ServiceDetailsTwoPrice /> */}
                             </main>
                             <HomeMainFooter bgColor='#F6F6F9' quikLinkCls="" socialBtnCls='social-btn-cls' />
                         </div>

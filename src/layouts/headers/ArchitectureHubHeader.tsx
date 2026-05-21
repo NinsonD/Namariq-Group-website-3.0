@@ -35,7 +35,7 @@ const ArchitectureHubHeader = () => {
                                     </div>
                                     <div className="tp-header-8-middle">
                                         <div className="tp-header-logo">
-                                            <Link href="/">
+                                            <Link href="/shop-with-slider-light">
                                                 <Image style={{ width: "100%", height: "auto" }} width={120} src={logoBlack} alt="logo" />
                                             </Link>
                                         </div>

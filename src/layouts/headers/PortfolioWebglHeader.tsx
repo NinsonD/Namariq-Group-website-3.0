@@ -33,7 +33,7 @@ const PortfolioWebglHeader: React.FC<PortfolioWebglHeaderProps> = (
                             <div className="tp-header-14-wrapper d-flex align-items-center justify-content-between">
                                 <div className="tp-header-14-left">
                                     <div className="tp-header-logo">
-                                        <Link href="/">
+                                        <Link href="/shop-with-slider-light">
                                             <Image
                                                 src={logoBlack ? logoB : logoWhite}
                                                 alt={logoBlack ? "Dark logo" : "Light logo"}

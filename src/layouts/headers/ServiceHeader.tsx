@@ -16,7 +16,7 @@ const ServiceHeader = () => {
                     <div className="row align-items-center">
                         <div className="col-6">
                             <div className="tp-header-logo">
-                                <Link href="/">
+                                <Link href="/shop-with-slider-light">
                                     <Image width={140} src={logo} alt="logo" />
                                 </Link>
                             </div>

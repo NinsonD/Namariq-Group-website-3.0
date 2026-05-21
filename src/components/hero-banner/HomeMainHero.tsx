@@ -27,7 +27,7 @@ const HomeMainHero = () => {
                             <div className="tp-hero-info d-flex align-items-start justify-content-between tp_text_anim">
                                 <p>Hey! is the ultimate Agntix <br /> Agency template for professionals <br /> in the design industry.</p>
                                 <span>
-                                    <Link href="/contact">
+                                    <Link href="/shop-with-slider-light">
                                         <ArrowSvg width="22" height="22" color="currentcolor" viewBox="0 0 22 22" pathValue="M1 21L21 1M21 1H1M21 1V21" />
                                         <ArrowSvg width="22" height="22" color="currentcolor" viewBox="0 0 22 22" pathValue="M1 21L21 1M21 1H1M21 1V21" />
                                     </Link>
@@ -42,7 +42,7 @@ const HomeMainHero = () => {
                                     </div>
                                     <p>“The depth of exploration and quality of the work was great”</p>
                                     <div className="tp-hero-link text-end">
-                                        <Link href="/about-us-light">More</Link>
+                                        <Link href="/shop-with-slider-light">More</Link>
                                     </div>
                                 </div>
                             </div>

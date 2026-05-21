@@ -26,7 +26,7 @@ const CryptoCurrencyHeader = () => {
                         <div className="row align-items-center">
                             <div className="col-xl-2 col-lg-5 col-5">
                                 <div className="tp-header-logo">
-                                    <Link href="/">
+                                    <Link href="/shop-with-slider-light">
                                         <Image width={120} className="logo-white" src={logoWhite} alt="logo white" />
                                         <Image width={120} className="logo-black d-none" src={logoBlack} alt="logo black" />
                                     </Link>
@@ -48,6 +48,9 @@ const CryptoCurrencyHeader = () => {
                                                 <ArrowEleven />
                                             </span>
                                             </Link>
+                                        </div>
+                                        <div className="tp-header-btn-box d-none d-md-block ml-10">
+                                            <a href="https://namariqgroup.ae/" target="_blank" rel="noopener noreferrer" className="tp-btn-outline tp-btn-light-bg">Shop</a>
                                         </div>
                                         <div className="tp-header-bar ml-20 d-xl-none">
                                             <button onClick={() => setOpenOffCanvas(true)} className="tp-offcanvas-open-btn">

@@ -22,7 +22,7 @@ const CorporateAgencyHeader = () => {
                     <div className="row align-items-center">
                         <div className="col-xl-3 col-lg-4 col-md-6 col-4">
                             <div className="tp-header-9-logo">
-                                <Link href="/">
+                                <Link href="/shop-with-slider-light">
                                     <Image className="logo-1" width={120} src={logoWhite} alt="logo-white" />
                                     <Image className="logo-2" width={120} src={logoBlack} alt="logo-black" />
                                 </Link>

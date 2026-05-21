@@ -18,7 +18,7 @@ const PortfolioThumbSliderHeader = () => {
                                 <div className="tp-header-14-wrapper d-flex align-items-center justify-content-between">
                                     <div className="tp-header-14-left">
                                         <div className="tp-header-logo">
-                                            <Link href="/"><Image width={120} src={logoWhite} alt="logo white"></Image></Link>
+                                            <Link href="/shop-with-slider-light"><Image width={120} src={logoWhite} alt="logo white"></Image></Link>
                                         </div>
                                     </div>
                                     <div className="tp-header-14-right d-flex align-items-center">

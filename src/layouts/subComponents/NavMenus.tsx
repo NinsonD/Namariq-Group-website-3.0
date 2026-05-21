@@ -1,13 +1,18 @@
 "use client";
 import headerMenuData from "@/data/header-menu/menuData";
 import ThemeLink from "@/components/ThemeLink";
-import { Submenu } from "@/types/menu-d-t";
+import { MenuItem, Submenu } from "@/types/menu-d-t";
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-export default function NavMenus() {
-  const [hoveredMenu, setHoveredMenu] = useState<number | null>(headerMenuData[0]?.id || null);
+interface NavMenusProps {
+  menuData?: MenuItem[];
+}
+
+export default function NavMenus({ menuData }: NavMenusProps) {
+  const menus = menuData || headerMenuData;
+  const [hoveredMenu, setHoveredMenu] = useState<number | null>(menus[0]?.id || null);
 
   // Renders nested submenus
   const renderSubmenu = (submenus: Submenu[] = []) => {
@@ -45,21 +50,21 @@ export default function NavMenus() {
 
   return (
     <ul>
-      {headerMenuData.map((menu) => (
-        <li
-          key={menu.id}
-          className={`has-dropdown ${menu.megaMenu || menu.smallMenu || menu.mediumMenu ? "p-static" : ""
-            } ${hoveredMenu === menu.id ? 'active' : ''}`}
-
-          onMouseEnter={() => setHoveredMenu(menu.id)}
-          onMouseLeave={() => setHoveredMenu(null)}
-        >
-          <Link href={menu.link}>
-            {menu.title}
-            {menu.pluseIncon && (
-              <span className="dropdown-btn"></span>
-            )}
-          </Link>
+      {menus.map((menu) => {
+        const hasDropdown = !!(menu.megaMenu || menu.smallMenu || menu.mediumMenu || menu.submenus?.length);
+        return (
+          <li
+            key={menu.id}
+            className={`${hasDropdown ? 'has-dropdown' : ''} ${menu.megaMenu || menu.smallMenu || menu.mediumMenu ? "p-static" : ""} ${hoveredMenu === menu.id ? 'active' : ''}`}
+            onMouseEnter={() => setHoveredMenu(menu.id)}
+            onMouseLeave={() => setHoveredMenu(null)}
+          >
+            <Link href={menu.link}>
+              {menu.title}
+              {hasDropdown && menu.pluseIncon && (
+                <span className="dropdown-btn"></span>
+              )}
+            </Link>
 
           {menu.megaMenu || menu.smallMenu || menu.mediumMenu ? (
             <div className={`tp-megamenu-wrapper ${menu.smallMenu ? "megamenu-small" : ""} mega-menu megamenu-white-bg`}>
@@ -170,7 +175,8 @@ export default function NavMenus() {
             </ul>
           ) : null}
         </li>
-      ))}
+      );
+      })}
     </ul>
   );
 }

@@ -9,6 +9,24 @@ import { useState } from "react";
 import Image from 'next/image';
 import Link from 'next/link';
 
+import { MenuItem } from "@/types/menu-d-t";
+
+const homeHeaderMenuData: MenuItem[] = [
+    { id: 1, title: "Home", link: "/shop-with-slider-light" },
+    { id: 2, title: "About", link: "/shop-with-slider-light" },
+    { id: 3, title: "Our Divisions", link: "/shop-with-slider-light" },
+    { id: 4, title: "Pages", link: "/shop-with-slider-light" },
+    { id: 5, title: "Contact Us", link: "/shop-with-slider-light" }
+];
+
+const homeMobileMenuData = [
+    { id: 1, title: "Home", link: "/shop-with-slider-light", megaMenu: false },
+    { id: 2, title: "About", link: "/shop-with-slider-light", megaMenu: false },
+    { id: 3, title: "Our Divisions", link: "/shop-with-slider-light", megaMenu: false },
+    { id: 4, title: "Pages", link: "/shop-with-slider-light", megaMenu: false },
+    { id: 5, title: "Contact Us", link: "/shop-with-slider-light", megaMenu: false }
+];
+
 const HomeMainHeader = () => {
     const [openOffCanvas, setOpenOffCanvas] = useState(false);
     const isSticky = useStickyHeader(20);
@@ -21,7 +39,7 @@ const HomeMainHeader = () => {
                     <div className="row align-items-center">
                         <div className="col-xl-2 col-lg-6 col-6">
                             <div className="tp-header-logo">
-                                <Link href="/">
+                                <Link href="/shop-with-slider-light">
                                     <Image width={120} className="logo-white" src={logoWhite} alt="logo-white" />
                                     <Image width={120} className="logo-black d-none" src={logoBlack} alt="logo-black" />
                                 </Link>
@@ -32,7 +50,7 @@ const HomeMainHeader = () => {
                             <div className="tp-header-box text-center">
                                 <div className={`tp-header-menu tp-header-dropdown dropdown-white-bg`}>
                                     <nav className="tp-mobile-menu-active">
-                                        <NavMenus />
+                                        <NavMenus menuData={homeHeaderMenuData} />
                                     </nav>
                                 </div>
                             </div>
@@ -44,7 +62,7 @@ const HomeMainHeader = () => {
                                     <Link href="#">De</Link>
                                 </div>
                                 <div className="tp-header-btn-box ml-25 d-none d-md-flex">
-                                    <Link href="/portfolio-col-2-light" className="tp-btn-black btn-red-bg">
+                                    <Link href="/shop-with-slider-light" className="tp-btn-black btn-red-bg">
                                         <span className="tp-btn-black-filter-blur">
                                             <ButtonBlurFilter filterId="buttonFilter" />
                                         </span>
@@ -55,6 +73,9 @@ const HomeMainHeader = () => {
                                             </span>
                                         </span>
                                     </Link>
+                                </div>
+                                <div className="tp-header-btn-box ml-10 d-none d-md-flex">
+                                    <Link href="/shop-with-slider-light" className="tp-btn-outline">Shop</Link>
                                 </div>
                                 <div className="tp-header-bar ml-20 d-xl-none">
                                     <button onClick={() => setOpenOffCanvas(true)} className="tp-offcanvas-open-btn">
@@ -70,7 +91,7 @@ const HomeMainHeader = () => {
             </div>
 
             {/* off canvas */}
-            <OffCanvasPanel openOffcanvas={openOffCanvas} setOpenOffcanvas={setOpenOffCanvas} />
+            <OffCanvasPanel openOffcanvas={openOffCanvas} setOpenOffcanvas={setOpenOffCanvas} mobileMenuData={homeMobileMenuData} />
             {/* off canvas */}
         </>
     );

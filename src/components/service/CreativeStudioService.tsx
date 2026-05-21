@@ -18,7 +18,7 @@ const CreativeStudioService = () => {
                         <div className="col-xl-6 col-lg-7">
                             <div className="creative-blog-title-box">
                                 <h4 className="tp-section-title fs-44">
-                                    How we take your <br /> business to the next level
+                                    Delivering complete solutions across multiple industries
                                 </h4>
                             </div>
                         </div>

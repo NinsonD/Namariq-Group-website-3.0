@@ -27,7 +27,7 @@ const MobileApplicationHeader = () => {
                                 <div className="row align-items-center">
                                     <div className="col-xl-2 col-lg-4 col-md-6 col-5">
                                         <div className="tp-header-10-logo">
-                                            <Link href="/">
+                                            <Link href="/shop-with-slider-light">
                                                 <Image width={120} src={logoBlack} alt="logo-light" />
                                             </Link>
                                         </div>
@@ -45,6 +45,11 @@ const MobileApplicationHeader = () => {
                                                         <Link className="tp-btn-gradient sm p-relative" href="/register">
                                                             Sign up
                                                         </Link>
+                                                    </div>
+                                                </div>
+                                                <div className="tp-header-10-btn-box ml-10 d-none d-sm-block">
+                                                    <div className="animated-border-box radius-style-2">
+                                                        <a className="tp-btn-outline sm" href="https://namariqgroup.ae/" target="_blank" rel="noopener noreferrer">Shop</a>
                                                     </div>
                                                 </div>
                                                 <div className="tp-header-10-offcanvas ml-20">

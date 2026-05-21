@@ -28,8 +28,7 @@ const HomeMainAbout = ({ bgColur, spacingCls = "pb-120" }: aboutPropsDT) => {
                             <div className="tp-about-wrap">
                                 <div className="tp-about-text tp_fade_anim">
                                     <p>
-                                        An independent web design and branding agency in Manchester set up in 2010 who care,
-                                        build relationships, have industry experience, and win awards.
+                                        A diversified UAE business group delivering trusted solutions in building materials, interior décor, insulation systems, water pumps, IT technologies, and healthcare services.
                                     </p>
                                 </div>
                                 <div className="row">

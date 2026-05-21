@@ -26,7 +26,7 @@ const ITSolutionHeader = () => {
                             <div className="row align-items-center">
                                 <div className="col-xl-2 col-lg-4 col-md-6 col-5">
                                     <div className="tp-header-10-logo">
-                                        <Link href="/">
+                                        <Link href="/shop-with-slider-light">
                                             <Image width={120} src={logoBlack} alt="logo-light" />
                                         </Link>
                                     </div>
@@ -59,6 +59,9 @@ const ITSolutionHeader = () => {
                                                         </span>
                                                     </i>
                                                 </Link>
+                                            </div>
+                                            <div className="tp-header-11-btn-box d-none d-md-block ml-10">
+                                                <a className="tp-btn-outline d-flex align-items-center justify-content-center" href="https://namariqgroup.ae/" target="_blank" rel="noopener noreferrer">Shop</a>
                                             </div>
                                             <div className="tp-header-10-offcanvas ml-15">
                                                 <div className="tp-header-bar">

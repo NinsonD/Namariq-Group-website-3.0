@@ -21,7 +21,7 @@ const DigitalMarketingHeader = () => {
                         <div className="row align-items-center">
                             <div className="col-xl-1 col-lg-5 col-5">
                                 <div className="tp-header-logo">
-                                    <Link href="/">
+                                    <Link href="/shop-with-slider-light">
                                         <Image className="logo-white" width={120} src={logoBlack} alt="logo" />
                                     </Link>
                                 </div>

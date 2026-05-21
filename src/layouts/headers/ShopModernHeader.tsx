@@ -3,9 +3,7 @@ import logoWhite from '../../../public/assets/img/logo/logo-white.png';
 import logoShop from '../../../public/assets/img/logo/logo-shop.png';
 import OffCanvasPanel from '@/components/offcanvas/OffCanvasPanel';
 import useStickyHeader from '@/hooks/useStickyHeader';
-import useGlobalContext from '@/hooks/useContext';
 import NavMenus from '../subComponents/NavMenus';
-import { SearchIcon } from '@/svg';
 import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -16,7 +14,6 @@ interface ShopModernHeaderProps {
 }
 
 const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", useWhiteLogo = false }) => {
-    const { toggleSearch, toggleCartOffcanvas } = useGlobalContext();
     const [openOffCanvas, setOpenOffCanvas] = useState(false);
     const [isLangMenuOpen, setIsLangMenuOpen] = useState(false);
     const isSticky = useStickyHeader(20);
@@ -43,7 +40,7 @@ const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", 
                             {/* Logo */}
                             <div className="col-xxl-2 col-xl-2 col-lg-6 col-md-6 col-6">
                                 <div className="tp-header-shop-logo text-xl-center">
-                                    <Link href="/">
+                                    <Link href="/shop-with-slider-light">
                                         {useWhiteLogo ? (
                                             <>
                                                 <Image className="logo-1" width={120} src={logoWhite} alt="logo" />
@@ -62,22 +59,6 @@ const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", 
                                     <div className="tp-header-shop-action">
                                         <ul>
                                             {/* Search Button */}
-                                            <li className="d-none d-md-block">
-                                                <div className="tp-header-shop-search">
-                                                    <button onClick={toggleSearch} className="tp-search-open-btn">
-                                                        <SearchIcon width='16' height='16' strokeColor="currentColor" />
-                                                    </button>
-                                                </div>
-                                            </li>
-                                            <li>
-                                                <div className="tp-header-shop-cart">
-                                                    <button onClick={toggleCartOffcanvas} className="cartmini-open-btn">
-                                                        Cart
-                                                        <span>3</span>
-                                                    </button>
-                                                </div>
-                                            </li>
-
                                             {/* Language Selector */}
                                             <li>
                                                 <div className="tp-header-shop-lang d-none d-xl-block">
@@ -109,11 +90,7 @@ const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", 
                                                     {/* Language Dropdown */}
 
                                                     <ul className={`header-lang-submenu ${isLangMenuOpen ? 'open' : ''}`}>
-                                                        <li>
-                                                            <Link className="tp-line-white" href="#" onClick={() => setIsLangMenuOpen(false)}>Arabic</Link>{" "}
-                                                            <Link className="tp-line-white" href="#" onClick={() => setIsLangMenuOpen(false)}>Spanish</Link>{" "}
-                                                            <Link className="tp-line-white" href="#" onClick={() => setIsLangMenuOpen(false)}>Mandarin</Link>
-                                                        </li>
+
                                                     </ul>
                                                 </div>
 
@@ -127,6 +104,9 @@ const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", 
                                                         </button>
                                                     </div>
                                                 </div>
+                                            </li>
+                                            <li className="d-none d-md-block">
+                                                <Link href="https://namariqgroup.ae/" target="_blank" rel="noopener noreferrer">Shop</Link>
                                             </li>
                                         </ul>
                                     </div>

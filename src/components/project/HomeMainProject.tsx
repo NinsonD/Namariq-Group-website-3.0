@@ -15,7 +15,7 @@ const HomeMainProject = () => {
                         </div>
                         <div className="col-md-6">
                             <div className="tp-project-link text-start text-md-end">
-                                <Link href="/portfolio-col-3-light" className="tp-btn-black btn-red-bg">
+                                <Link href="/shop-with-slider-light" className="tp-btn-black btn-red-bg">
                                     <span className="tp-btn-black-filter-blur">
                                         <ButtonBlurFilter filterId='buttonFilter6' />
                                     </span>

@@ -14,6 +14,15 @@ import { ImageDT } from '@/types/custom-d-t';
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
+import defaultMobileMenuData from '@/data/header-menu/mobileMenuData';
+
+type MobileMenuItem = (typeof defaultMobileMenuData)[number];
+
+type OffCanvasPanelProps = {
+    openOffcanvas: boolean;
+    setOpenOffcanvas: React.Dispatch<React.SetStateAction<boolean>>;
+    mobileMenuData?: MobileMenuItem[];
+};
 
 const galleryImages: ImageDT[] = [
     { id: 1, imgSrc: offcanvas1 },
@@ -22,14 +31,7 @@ const galleryImages: ImageDT[] = [
     { id: 4, imgSrc: offcanvas4 }
 ];
 
-// prop type
-type IProps = {
-    openOffcanvas: boolean;
-    setOpenOffcanvas: React.Dispatch<React.SetStateAction<boolean>>;
-};
-
-
-const OffCanvasPanel: React.FC<IProps> = ({ openOffcanvas, setOpenOffcanvas }) => {
+const OffCanvasPanel: React.FC<OffCanvasPanelProps> = ({ openOffcanvas, setOpenOffcanvas, mobileMenuData }) => {
     return (
         <>
             <div className={`tp-offcanvas-area ${openOffcanvas ? "opened" : ""}`}>
@@ -53,7 +55,7 @@ const OffCanvasPanel: React.FC<IProps> = ({ openOffcanvas, setOpenOffcanvas }) =
                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, </p>
                         </div>
                         <div className="tp-offcanvas-menu d-xl-none">
-                            <nav><MainMobileMenu /></nav>
+                            <nav><MainMobileMenu menuData={mobileMenuData} /></nav>
                         </div>
                         <div className="tp-offcanvas-gallery d-none d-xl-block">
                             <div className="row gx-2">

@@ -27,7 +27,7 @@ const StartupAgencyHeader = () => {
                                 <div className="tp-header-12-wrapper d-flex align-items-center justify-content-between">
                                     <div className="tp-header-8-left d-flex align-items-center">
                                         <div className="tp-header-logo">
-                                            <Link href="/"> <Image width={120} src={logoBlack} alt="logo" /></Link>
+                                            <Link href="/shop-with-slider-light"> <Image width={120} src={logoBlack} alt="logo" /></Link>
                                         </div>
                                     </div>
                                     <div className="tp-header-12-middle">

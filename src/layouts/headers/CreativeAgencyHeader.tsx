@@ -19,7 +19,7 @@ const CreativeAgencyHeader = () => {
                             <div className="col-xl-12">
                                 <div className="tp-header-5-box d-flex align-items-center justify-content-between">
                                     <div className="tp-header-5-logo">
-                                        <Link href="/">
+                                        <Link href="/shop-with-slider-light">
                                             <Image width={120} src={logo} alt="logo" />
                                         </Link>
                                     </div>

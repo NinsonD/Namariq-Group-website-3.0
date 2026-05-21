@@ -3,7 +3,13 @@ import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 
-const MainMobileMenu = () => {
+type MobileMenuItem = (typeof mobileMenuData)[number];
+
+interface MainMobileMenuProps {
+    menuData?: MobileMenuItem[];
+}
+
+const MainMobileMenu = ({ menuData = mobileMenuData }: MainMobileMenuProps) => {
     const [activeMenu, setActiveMenu] = useState<number | null>(null);
     const [activeSubmenu, setActiveSubmenu] = useState<number | null>(null);
 
@@ -37,14 +43,18 @@ const MainMobileMenu = () => {
     return (
         <>
             <ul>
-                {mobileMenuData.map((menuItem) => (
-                    <li key={menuItem.id} className={`has-dropdown ${activeMenu === menuItem.id ? 'active' : ''}`}>
-                        <Link href={menuItem.link} onClick={(e) => {
-                            e.preventDefault();
-                            toggleMenu(menuItem.id);
-                        }}>
-                            {menuItem.title}
-                        </Link>
+                {menuData.map((menuItem) => {
+                    const hasChildren = menuItem.megaMenu || menuItem.submenu;
+                    return (
+                        <li key={menuItem.id} className={`has-dropdown ${activeMenu === menuItem.id ? 'active' : ''}`}>
+                            <Link href={menuItem.link} onClick={(e) => {
+                                if (hasChildren) {
+                                    e.preventDefault();
+                                    toggleMenu(menuItem.id);
+                                }
+                            }}>
+                                {menuItem.title}
+                            </Link>
 
                         {menuItem.megaMenu ? (
                             <div className="tp-megamenu-wrapper mega-menu megamenu-white-bg" style={{ display: `${activeMenu === menuItem.id ? 'block' : 'none'}` }}>
@@ -124,7 +134,8 @@ const MainMobileMenu = () => {
                             <i className="fa-solid fa-plus"></i>
                         </button>
                     </li>
-                ))}
+                    );
+                })}     
             </ul>
         </>
     );

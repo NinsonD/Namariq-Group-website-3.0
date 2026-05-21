@@ -25,7 +25,7 @@ const UniqueAIImageHeader = () => {
                             <div className="row align-items-center">
                                 <div className="col-xl-2 col-lg-4 col-md-6 col-5">
                                     <div className="tp-header-7-logo">
-                                        <Link href="/">
+                                        <Link href="/shop-with-slider-light">
                                             <Image width={120} className="logo-white" src={logoWhite} alt="logo" />
                                             <Image width={120} className="logo-black d-none" src={logoBlack} alt="logo" />
                                         </Link>
@@ -46,9 +46,14 @@ const UniqueAIImageHeader = () => {
                                             </div>
                                             <div className="tp-header-7-btn-box d-none d-sm-block">
                                                 <div className="animated-border-box">
-                                                    <Link className="tp-btn-gradient sm p-relative" href="/register">Sign up</Link>
+                                                        <Link className="tp-btn-gradient sm p-relative" href="/register">Sign up</Link>
                                                 </div>
                                             </div>
+                                                <div className="tp-header-7-btn-box ml-10 d-none d-sm-block">
+                                                    <div className="animated-border-box">
+                                                        <a className="tp-btn-outline sm" href="https://namariqgroup.ae/" target="_blank" rel="noopener noreferrer">Shop</a>
+                                                    </div>
+                                                </div>
                                             <div className="tp-header-bar ml-20 d-xl-none">
                                                 <button onClick={() => setOpenOffCanvas(true)} className="tp-offcanvas-open-btn">
                                                     <i></i>

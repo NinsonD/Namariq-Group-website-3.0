@@ -19,7 +19,7 @@ const CreativeStudioHeader = () => {
                     <div className="container-fluid">
                         <div className="row align-items-center">
                             <div className="col-xl-2 col-lg-6 col-md-6 col-6">
-                                <Link href="/">
+                                <Link href="/shop-with-slider-light">
                                     <Image className="logo-black" width={120} src={logoBlack} alt="logo-black" />
                                 </Link>
                             </div>
@@ -46,6 +46,9 @@ const CreativeStudioHeader = () => {
                                                 </span>
                                             </span>
                                         </Link>
+                                    </div>
+                                    <div className="tp-header-btn-box ml-10 d-none d-md-block">
+                                        <a href="https://namariqgroup.ae/" target="_blank" rel="noopener noreferrer" className="tp-btn-outline">Shop</a>
                                     </div>
                                     <div className="tp-header-bar ml-20 d-xl-none">
                                         <button onClick={() => setOpenOffCanvas(true)} className="tp-offcanvas-open-btn">

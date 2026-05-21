@@ -34,9 +34,9 @@ const AboutUsLightMain = () => {
                                 <AboutUsBanner />
                                 <HomeMainAbout bgColur='#F6F6F9' spacingCls='pb-140' />
                                 <AboutUsService />
-                                <HomeMainFunFact />
+                                {/* <HomeMainFunFact /> */}
                                 <HomeMainWork />
-                                <AboutUsTeam />
+                                {/* <AboutUsTeam /> */}
                                 <AboutUsAward />
                             </main>
                             <HomeMainFooter />

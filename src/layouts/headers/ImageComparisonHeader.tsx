@@ -18,7 +18,7 @@ const ImageComparisonHeader = () => {
                             <div className="tp-header-14-wrapper d-flex align-items-center justify-content-between">
                                 <div className="tp-header-14-left">
                                     <div className="tp-header-logo">
-                                        <Link href="/">
+                                        <Link href="/shop-with-slider-light">
                                             <Image src={blackLogo} width={120} alt="logo" />
                                         </Link>
                                     </div>
