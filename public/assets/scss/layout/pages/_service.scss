@@ -603,6 +603,58 @@
     }
 }
 
+.about-us-service-compact{
+    & .creative-service-item.about-us-4{
+        align-items: center !important;
+        padding-top: 22px;
+        padding-bottom: 22px;
+        gap: 24px;
+        @media #{$xs}{
+            gap: 14px;
+        }
+    }
+    & .creative-service-content{
+        align-items: center !important;
+        min-width: 0;
+        & > span{
+            flex: 0 0 auto;
+            margin-top: 0;
+            font-size: 18px;
+            line-height: 1;
+            @media #{$xs}{
+                font-size: 14px;
+            }
+        }
+    }
+    & .creative-service-title-info{
+        min-width: 0;
+    }
+    & .creative-service-title{
+        font-size: clamp(36px, 5.2vw, 82px) !important;
+        line-height: 1 !important;
+        letter-spacing: -0.045em;
+        margin-bottom: 0;
+        @media #{$xl}{
+            font-size: clamp(34px, 4.6vw, 64px) !important;
+        }
+        @media #{$lg}{
+            font-size: clamp(32px, 4.2vw, 58px) !important;
+        }
+        @media #{$md}{
+            font-size: clamp(30px, 5vw, 46px) !important;
+        }
+        @media #{$xs}{
+            font-size: clamp(24px, 7.4vw, 38px) !important;
+        }
+        & a{
+            white-space: nowrap;
+        }
+    }
+    & .creative-service-link{
+        flex: 0 0 auto;
+    }
+}
+
 .design-service{
     &-area{
         @media #{$lg}{
@@ -2027,9 +2079,9 @@
                 }
             }
             &-icon{
-                padding-bottom: 165px;
+                padding-bottom: 34px;
                 @media #{$md,$xs} {
-                    padding-bottom: 100px;
+                    padding-bottom: 28px;
                 }
                 & span{
                     display: inline-block;
@@ -2142,8 +2194,8 @@
             background: transparent;
             border: 1px solid #999;
             &.swiper-pagination-bullet-active{
-                border-color: var(--tp-common-green-regular);
-                background-color: var(--tp-common-green-regular);
+                border-color: var(--tp-brand-primary);
+                background-color: var(--tp-brand-primary);
             }
         }
     }
@@ -2151,8 +2203,18 @@
     &-padding-area{
         margin: 0 20px;
         border-radius: 24px;
+        background-color: rgba(0, 73, 142, 0.05);
         @media #{$xs} {
             margin: 0;
+        }
+        & .tp-service-4-brand-primary{
+            background-color: var(--tp-brand-primary);
+            & .tp-brand-title{
+                color: var(--tp-common-white);
+                &::after{
+                    background-color: var(--tp-common-white);
+                }
+            }
         }
         & .dgm-footer-bg {
             overflow: hidden;
@@ -2269,7 +2331,11 @@
                 width: 220px;
                 display: grid;
                 place-content: center;
-                background-color: var(--tp-common-green-regular);
+                color: var(--tp-common-white);
+                background-color: var(--tp-brand-secondary);
+                & svg path{
+                    fill: currentColor;
+                }
                 @media #{$xs} {
                     position: static;
                     margin: 0;

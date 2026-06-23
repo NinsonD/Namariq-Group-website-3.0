@@ -5,7 +5,7 @@ import NavMenus from '../subComponents/NavMenus';
 import Image from 'next/image';
 import Link from 'next/link';
 
-const InnerPageHeader = ({ containerCls = " container-1750" }) => {
+const InnerPageHeader = ({ containerCls = "container-1750" }) => {
     const isSticky = useStickyHeader(20);
 
     return (
@@ -16,13 +16,13 @@ const InnerPageHeader = ({ containerCls = " container-1750" }) => {
                     <div className="row align-items-center">
                         <div className="col-xl-2 col-lg-6 col-6">
                             <div className="tp-header-logo">
-                                <Link href="/shop-with-slider-light">
+                                <Link href="/">
                                     <Image priority width={120} className="logo-white" src={logoBlack} alt="logo black" />
                                     <Image priority width={120} className="logo-black d-none" src={logoBlack} alt="logo black" />
                                 </Link>
                             </div>
                         </div>
-                        <div className="col-xl-8 d-none d-xl-block">
+                        <div className="col-xl-7 d-none d-xl-block">
                             <div className="tp-header-box text-center">
                                 <div className="tp-header-menu tp-header-dropdown dropdown-white-bg">
                                     <nav className="tp-mobile-menu-active">
@@ -31,19 +31,23 @@ const InnerPageHeader = ({ containerCls = " container-1750" }) => {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-xl-2 col-lg-6 col-6">
-                            <div className="tp-header-right text-end">
+                        <div className="col-xl-3 col-lg-6 col-6">
+                            <div className="tp-header-right text-end d-flex align-items-center justify-content-end gap-3">
                                 <div className="tp-header-14-bar-wrap ml-20">
-                                    <a href="https://namariqgroup.ae/" target="_blank" rel="noopener noreferrer" className="tp-header-8-bar">
-                                        <span>Shop Now</span>
-                                    </a>
+                                    <Link
+                                        className="tp-header-shop-now-link"
+                                        href="https://namariqgroup.ae/"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        Shop Now
+                                    </Link>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-
         </>
     );
 };

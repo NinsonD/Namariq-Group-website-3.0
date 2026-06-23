@@ -35,7 +35,7 @@ const DigitalMarketingMain = () => {
                                 <DigitalMarketingHero />
                                 <DigitalMarketingAbout />
                                 <DigitalMarketingStep />
-                                <DigitalMarketingService />
+                                {/* <DigitalMarketingService /> */}
                                 <DigitalMarketingBrand />
                                 <DigitalMarketingProject />
                                 <DigitalMarketingTeam />

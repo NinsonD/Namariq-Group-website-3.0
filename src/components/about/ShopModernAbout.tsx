@@ -1,16 +1,16 @@
-import circleText from '../../../public/assets/img/shop-home/about/circle-text.jpg';
-import about1 from '../../../public/assets/img/shop-home/about/about-1.jpg';
-import about2 from '../../../public/assets/img/shop-home/about/about-2.jpg';
-import about3 from '../../../public/assets/img/shop-home/about/about-3.jpg';
-import about4 from '../../../public/assets/img/shop-home/about/about-4.jpg';
-import about5 from '../../../public/assets/img/shop-home/about/about-5.jpg';
-import about6 from '../../../public/assets/img/shop-home/about/about-6.jpg';
+import logoShop from '../../../public/assets/img/logo/logo-shop.png';
+import about1 from '../../../public/assets/img/shop-home/about/about-1.png';
+import about2 from '../../../public/assets/img/shop-home/about/about-2.png';
+import about3 from '../../../public/assets/img/shop-home/about/about-3.png'; 
+import about4 from '../../../public/assets/img/shop-home/about/about-4.png';
+import about5 from '../../../public/assets/img/shop-home/about/about-5.png'; 
+import about6 from '../../../public/assets/img/shop-home/about/about-6.png'; 
 import Image from 'next/image';
 import Link from 'next/link';
 
 const ShopModernAbout = () => {
     return (
-        <div className="tp-shop-about-area tp-shop-about-ptb pt-100 pb-100">
+        <div className="tp-shop-about-area tp-shop-about-ptb pt-100">
             <div className="container container-1730">
                 <div className="row">
                     <div className="col-xl-3">
@@ -25,13 +25,18 @@ const ShopModernAbout = () => {
                     </div>
                     <div className="col-xl-6">
                         <div className="tp-shop-about-middle">
-                            <div className="tp-shop-about-circle-text text-center">
-                                <Image src={circleText} alt="circle image" />
+                            <div className="tp-shop-about-circle-text text-center" style={{ animation: 'none' }}>
+                                <Image
+                                    src={logoShop}
+                                    alt="Al Namariq Group logo"
+                                    style={{ width: '180px', height: 'auto' }}
+                                />
                             </div>
                             <div className="tp-shop-about-content text-center">
                                 <p>
-                                    Furniture inspired by our <br /> land & resources, clear
-                                    lines that reflect a patient & mastered <br /> gesture.
+                                    Al Namariq Group of Companies is a diversified UAE business group
+                                    specializing in building materials, interior décor, insulation systems,
+                                    water pump solutions, and IT technologies.
                                 </p>
                                 <div className="tp-shop-about-btn tp_fade_anim" data-delay=".3" data-fade-from="top" data-ease="bounce">
                                     <Link className="tp-checkout-btn border-style" href="/about-us-light">

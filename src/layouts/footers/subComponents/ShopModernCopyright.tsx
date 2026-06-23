@@ -7,12 +7,16 @@ const ShopModernCopyright = () => {
             <div className="row">
                 <div className="col-lg-6">
                     <div className="tp-footer-shop-copyright-text pl-100">
-                        <p className="space">©Agntix | {getCurrentYear()}</p>
+                        <p>©{getCurrentYear()} Namariq Group. All Rights Reserved.</p>
                     </div>
                 </div>
                 <div className="col-lg-6">
                     <div className="tp-footer-shop-copyright-text text-lg-end pr-100">
-                        <p>Design & Dev: <Link className="tp-line-white" href="#">Aqlova</Link></p>
+                        <p>
+                            <Link className="tp-line-white" href="/privacy-policy">Privacy Policy</Link>
+                            {" / "}
+                            <Link className="tp-line-white" href="/terms-and-conditions">Terms & Conditions</Link>
+                        </p>
                     </div>
                 </div>
             </div> 

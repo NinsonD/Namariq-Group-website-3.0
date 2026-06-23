@@ -13,10 +13,13 @@ export const brandMarqueeSwiperParams: SwiperOptions = {
   spaceBetween: 30,
   centeredSlides: true,
   allowTouchMove: false,
+  loopAdditionalSlides: 10,
   speed: 12000,
   autoplay: {
-    delay: 1,
-    disableOnInteraction: true,
+    delay: 0,
+    disableOnInteraction: false,
+    pauseOnMouseEnter: false,
+    waitForTransition: false,
   },
   freeMode: {
     enabled: true,

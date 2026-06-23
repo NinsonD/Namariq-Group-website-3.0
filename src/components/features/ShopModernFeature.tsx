@@ -1,26 +1,26 @@
-import { EasyReturnIcon, FastShippingIcon, SecurePaymentIcon } from '@/svg/FeaturesIcons';
+import { GuaranteedSafetyIcon, AwesomeDesignIcon, FastPerformanceIcon } from '@/svg/FeaturesIcons';
 
 const ShopModernFeature = () => {
     const features = [
         {
             id: 1,
-            title: "Fast & free shipping",
-            description: "Every single order ships for free. No minimums, no tiers, no fine print whatsoever.",
-            icon: <FastShippingIcon />,
+            title: "Trusted Brands",
+            description: "Partnering with leading global and regional manufacturers to deliver quality products for every construction requirement.",
+            icon: <GuaranteedSafetyIcon />,
             delay: ".3"
         },
         {
             id: 2,
-            title: "Secure payment",
-            description: "Pay with the world's most popular and secure payment methods.",
-            icon: <SecurePaymentIcon />,
+            title: "Comprehensive Product Range",
+            description: "From gypsum systems and insulation materials to ceiling solutions, water pumps, and construction accessories—all under one roof.",
+            icon: <AwesomeDesignIcon />,
             delay: ".5"
         },
         {
             id: 3,
-            title: "Flexible & Easy Return",
-            description: "Not happy? Return it within 30 days for a full refund.",
-            icon: <EasyReturnIcon />,
+            title: "Dedicated Customer Service",
+            description: "Committed to providing responsive support, competitive pricing, and dependable service throughout your project lifecycle.",
+            icon: <FastPerformanceIcon />,
             delay: ".7"
         }
     ];

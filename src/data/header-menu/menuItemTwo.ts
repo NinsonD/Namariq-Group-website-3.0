@@ -7,7 +7,7 @@ interface MenuItem {
 };
 
 const menuItemsTwo: MenuItem[] = [
-    { title: "Home", href: "/shop-with-slider-light" },
+    { title: "Home", href: "/" },
     { title: "About", href: "/about-us-light" },
     { title: "Our Divisions", href: "/service-4-light" },
     {
@@ -18,8 +18,7 @@ const menuItemsTwo: MenuItem[] = [
             { title: "Privacy Policy", href: "/privacy-policy" }
         ]
     },
-    { title: "Contact Us", href: "/contact-us-light" },
-    { title: "Shop", href: "https://namariqgroup.ae/" }
+    { title: "Contact Us", href: "/contact" }
 ];
 
 export default menuItemsTwo;

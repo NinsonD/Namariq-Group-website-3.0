@@ -54,7 +54,7 @@ import { bounceAnimation, textBounceAnimation } from "@/utils/titleAnimation";
 
 export const animationConfig: Record<string, (() => void)[]> = {
     //home page animation
-    "/": [funfactPanelAnimation, buttonBounceAnimation, servicePanelAnimation, textBounceAnimation, animationParagraph, bounceAnimation, textInvertAnim1, videoAnimation, panelAnimation],
+    "/": [productBannerAnimation],
     //design studio page
     "/design-studio": [heroAnimation, scrollMovingText, portfolioAnimation, textInvertAnim3],
     //digital marketing page

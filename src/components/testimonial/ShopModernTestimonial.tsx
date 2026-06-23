@@ -1,10 +1,9 @@
-import { TestimonialDT } from '@/types/testimonial-d-t';
-import testimonialsData from '@/data/testimonialData';
+import { shopModernTestimonialData } from '@/data/shopModernTestimonialData';
 import { StarIconTwo } from '@/svg';
 import Image from 'next/image';
 
 const ShopModernTestimonial = () => {
-    const displayTestimonial: TestimonialDT[] = testimonialsData.slice(50, 62)
+    const displayTestimonial = shopModernTestimonialData;
 
     const renderStars = () => {
         return Array(5).fill(0).map((_, i) => (

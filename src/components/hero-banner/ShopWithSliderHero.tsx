@@ -1,32 +1,68 @@
 
 "use client"
-import sliderBg1 from "../../../public/assets/img/shop-home/slider/shop-slider-1.jpg";
-import sliderBg2 from "../../../public/assets/img/shop-home/slider/shop-slider-2.jpg";
-import sliderBg3 from "../../../public/assets/img/shop-home/slider/shop-slider-3.jpg";
+import sliderBg1 from "../../../public/assets/img/shop-home/slider/shop-slider-1.png";
+import sliderBg2 from "../../../public/assets/img/shop-home/slider/shop-slider-3.png";
+import sliderBg3 from "../../../public/assets/img/shop-home/slider/shop-slider-2.jpg";
+import type { StaticImageData } from "next/image";
+import type { CSSProperties, ReactNode } from "react";
 import { EffectFade, Navigation, Pagination } from "swiper/modules";
 import { SwiperSlide, Swiper } from "swiper/react";
 import { ArrowHeroIcon } from "@/svg/ArrowIcons";
 import Link from "next/link";
 
+type HeroButton = {
+    label: string;
+    link: string;
+    className: string;
+    style?: CSSProperties;
+};
+
+type HeroSlide = {
+    subtitle: string;
+    title: ReactNode;
+    description: string;
+    buttons: HeroButton[];
+    bg?: StaticImageData;
+    video?: string;
+};
+
 const ShopWithSliderHero = () => {
-    const slides = [
+    const slides: HeroSlide[] = [
         {
-            subtitle: "[ Shop Smart, Shop Sorted ]",
-            title: (<> Discover Living <br /> <span>Room Chair</span></>),
-            link: "/shop",
+            subtitle: "Building Materials · IT · Interiors · Engineering",
+            title: (<><span>Building Growth <br /> Across Industries</span></>),
+            description: "A diversified business group committed to innovation, quality, and customer satisfaction. We provide reliable products, professional services, and sustainable solutions that help businesses and communities grow.",
+            buttons: [
+                { label: "Contact Us", link: "/contact", className: "tp-btn tp-btn-black-text", style: { marginLeft: 16 } },
+            ],
             bg: sliderBg1,
         },
         {
-            subtitle: "[ Shop Smart, Shop Sorted ]",
-            title: (<>Modern Room <br /> <span>Tables Await</span></>),
-            link: "/shop",
+            subtitle: "Construction · Industrial · Digital Services",
+            title: (<><span>Driving Innovation. <br /> Delivering Excellence.</span></>),
+            description: "With a strong commitment to quality and performance, Al Namariq Group serves multiple industries through specialized divisions and experienced professionals.",
+            buttons: [
+                { label: "Our Services", link: "/services", className: "tp-btn tp-btn-black-text" },
+            ],
             bg: sliderBg2,
         },
         {
-            subtitle: "[ Shop Smart, Shop Sorted ]",
-            title: (<>Find Your Perfect <br /> <span>Room Bed</span></>),
-            link: "/shop",
+            subtitle: "Materials · IT · Engineering · Trading",
+            title: (<><span>Your Trusted <br /> Business Partner</span></>),
+            description: "Providing end-to-end solutions with industry expertise, dependable support, and a customer-first approach.",
+            buttons: [
+                { label: "Get Started", link: "/contact", className: "tp-btn tp-btn-black-text" },
+            ],
             bg: sliderBg3,
+        },
+        {
+            subtitle: "Interiors · Materials · Craftsmanship",
+            title: (<><span>Spaces That Inspire. <br /> Solutions That Endure.</span></>),
+            description: "From thoughtfully selected materials to complete interior solutions, Al Namariq Group helps create spaces built for comfort, performance, and lasting value.",
+            buttons: [
+                { label: "Explore Our Divisions", link: "/service-4-light", className: "tp-btn tp-btn-black-text" },
+            ],
+            video: "/assets/video/al-namariq-hero.mp4",
         },
     ];
 
@@ -61,8 +97,20 @@ const ShopWithSliderHero = () => {
                                                     <h3 className="tp-hero-shop-2-slider-title">
                                                         {slide.title}
                                                     </h3>
+                                                    <p className="tp-hero-shop-2-slider-desc">
+                                                        {slide.description}
+                                                    </p>
                                                     <div className="tp-hero-shop-2-slider-btn">
-                                                        <Link href={slide.link}>Discover</Link>
+                                                        {slide.buttons?.map((button, btnIndex) => (
+                                                            <Link
+                                                                key={btnIndex}
+                                                                href={button.link}
+                                                                className={button.className}
+                                                                style={button.style}
+                                                            >
+                                                                {button.label}
+                                                            </Link>
+                                                        ))}
                                                     </div>
                                                 </div>
                                             </div>
@@ -71,8 +119,22 @@ const ShopWithSliderHero = () => {
                                     {/* bg image */}
                                     <div
                                         className="tp-hero-shop-2-slider-bg"
-                                        style={{ backgroundImage: `url(${slide.bg.src})` }}
-                                    ></div>
+                                        style={slide.bg ? { backgroundImage: `url(${slide.bg.src})` } : undefined}
+                                    >
+                                        {slide.video && (
+                                            <video
+                                                className="tp-hero-shop-2-slider-video"
+                                                autoPlay
+                                                muted
+                                                loop
+                                                playsInline
+                                                preload="metadata"
+                                                aria-hidden="true"
+                                            >
+                                                <source src={slide.video} type="video/mp4" />
+                                            </video>
+                                        )}
+                                    </div>
                                 </div>
                             </SwiperSlide>
                         ))}

@@ -1,16 +1,44 @@
-"use client"
+"use client";
+
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, FreeMode } from "swiper/modules";
 
-interface Slide {
-    content: string;
-}
-
 const ShopModernTextSlider = ({ varientClass = "shop-text-slider-style" }) => {
-    // Data for the slides
-    const slides: Slide[] = Array(10).fill({
-        content: "Free Shipping for all orders over $ 500"
-    });
+    const products = [
+        "Acoustic Ceiling Solutions",
+        "Gypsum Ceilings",
+        "Acoustic Ceilings",
+        "Mineral Fiber Ceilings",
+        "Grid Ceiling Systems",
+        "Wooden Ceiling Panels",
+        "Metal Ceiling Systems",
+        "Baffle Ceilings",
+        "Stretch Fabric Ceilings",
+        "External & Weather-Resistant Ceilings",
+        "Drywall Partition Systems",
+        "Fire-Rated Partitions",
+        "Acoustic & Soundproof Partitions",
+        "Wall Lining Systems",
+        "Cement Board Partitions",
+        "EIFS Systems",
+        "Soffit Insulation",
+        "Cement Board Cladding",
+        "Thermal Insulation Systems",
+        "Acoustic Wall Panels",
+        "Interior & Exterior Wall Finishes",
+        "Turnkey Interior Fit-Out",
+        "Design Coordination & Planning",
+        "Material Procurement",
+        "Ceiling, Partition & Cladding Execution",
+        "MEP Coordination",
+        "Project Management & Handover",
+        "Commercial Renovations",
+        "Hospitality Refurbishment",
+        "Retail & Office Remodeling",
+        "Interior Upgrades & Space Optimization",
+    ];
+
+    const marqueeItems = [...products, ...products];
 
     return (
         <div className={`shop-text-slider-area ${varientClass}`}>
@@ -19,29 +47,21 @@ const ShopModernTextSlider = ({ varientClass = "shop-text-slider-style" }) => {
                     className="shop-text-slider-active slide-transtion"
                     modules={[FreeMode, Autoplay]}
                     loop={true}
-                    speed={3000}
+                    speed={12000}
                     slidesPerView="auto"
                     freeMode={true}
-                    spaceBetween={0}
+                    spaceBetween={16}
                     centeredSlides={true}
                     allowTouchMove={false}
                     autoplay={{
                         delay: 1,
-                        disableOnInteraction: true,
-                    }}
-                    breakpoints={{
-                        1400: { slidesPerView: 5 },
-                        1200: { slidesPerView: 4 },
-                        992: { slidesPerView: 3 },
-                        768: { slidesPerView: 3 },
-                        576: { slidesPerView: 2 },
-                        380: { slidesPerView: 1 },
+                        disableOnInteraction: false,
                     }}
                 >
-                    {slides.map((slide, index) => (
+                    {marqueeItems.map((product, index) => (
                         <SwiperSlide key={`text-slide-${index}`}>
                             <div className="shop-text-slider-item">
-                                <span>{slide.content}</span>
+                                <span>{product}</span>
                             </div>
                         </SwiperSlide>
                     ))}

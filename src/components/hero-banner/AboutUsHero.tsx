@@ -1,7 +1,6 @@
 import aboutShape from '../../../public/assets/img/about-us/about-us-4/about-us-4-shape-1.png';
 import aboutBg from '../../../public/assets/img/about-us/about-us-4/about-us-4-bg.png';
 import Image from 'next/image';
-import React from 'react';
 
 const AboutUsHero = () => {
     return (
@@ -24,7 +23,7 @@ const AboutUsHero = () => {
                                             <path d="M77 7.96366L80.5 4.48183L77 1" stroke="#111013" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </div>
-                                    <p>Al Namariq Group of Companies is a diversified UAE business group <br />specializing in building materials, interior décor, insulation systems,<br/>water pump solutions, IT technologies, and healthcare services.</p>
+                                    <p>Al Namariq Group of Companies is a diversified UAE business group <br />specializing in building materials, interior décor, insulation systems,<br />water pump solutions, IT technologies, and healthcare services.</p>
                                 </div>
                             </div>
                         </div>

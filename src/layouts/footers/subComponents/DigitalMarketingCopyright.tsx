@@ -25,8 +25,8 @@ const DigitalMarketingCopyright = () => {
                         <div className="tp-copyright-2-right">
                             <div className="tp-copyright-2-menu text-md-end text-center">
                                 <ul>
-                                    <li><Link href="#">Privacy policy </Link></li>{" "}
-                                    <li><Link href="#">Terms and conditions</Link></li>
+                                    <li><Link href="/privacy-policy">Privacy policy </Link></li>{" "}
+                                    <li><Link href="/terms-and-conditions">Terms and conditions</Link></li>
                                 </ul>
                             </div>
                         </div>

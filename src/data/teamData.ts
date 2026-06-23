@@ -9,11 +9,13 @@ import team7 from "../../public/assets/img/home-03/team/team-3.jpg";
 import team8 from "../../public/assets/img/home-03/team/team-4.jpg";
 
 // Import all team images for about us page
-import team15 from '../../public/assets/img/about-us/about-us-4/team/team-1.jpg';
-import team16 from '../../public/assets/img/about-us/about-us-4/team/team-2.jpg';
-import team17 from '../../public/assets/img/about-us/about-us-4/team/team-3.jpg';
-import team18 from '../../public/assets/img/about-us/about-us-4/team/team-4.jpg';
-import team19 from '../../public/assets/img/about-us/about-us-4/team/team-5.jpg';
+import team4About from '../../public/assets/img/about-us/about-us-4/team/team-4.jpg';
+import team5About from '../../public/assets/img/about-us/about-us-4/team/team-5.jpg';
+import team6About from '../../public/assets/img/about-us/about-us-4/team/team-6.jpg';
+import team7About from '../../public/assets/img/about-us/about-us-4/team/team-7.jpg';
+import team8About from '../../public/assets/img/about-us/about-us-4/team/team-8.jpg';
+import team9About from '../../public/assets/img/about-us/about-us-4/team/team-9.jpg';
+import team10About from '../../public/assets/img/about-us/about-us-4/team/team-10.jpg';
 
 const teamMembersData: TeamMember[] = [
   {
@@ -176,51 +178,51 @@ const teamMembersData: TeamMember[] = [
   //about us inner page team data
   {
     id: 16,
-    image: team15,
-    name: 'Andrew',
-    position: 'Developer',
+    image: team4About,
+    name: 'Mylon Smith',
+    position: 'Web Developer',
     link: '/team-details-light'
   },
   {
     id: 17,
-    image: team16,
-    name: 'Sophia',
-    position: 'Developer',
+    image: team5About,
+    name: 'Anna Brown',
+    position: 'UI/UX Designer',
     link: '/team-details-light'
   },
   {
     id: 18,
-    image: team17,
-    name: 'Emma',
-    position: 'Developer',
+    image: team6About,
+    name: 'Jake Williams',
+    position: 'Backend Developer',
     link: '/team-details-light'
   },
   {
     id: 19,
-    image: team18,
-    name: 'James',
-    position: 'Developer',
+    image: team7About,
+    name: 'Emily Clark',
+    position: 'Frontend Developer',
     link: '/team-details-light'
   },
   {
     id: 20,
-    image: team19,
-    name: 'Oliver',
-    position: 'Developer',
+    image: team8About,
+    name: 'Liam Johnson',
+    position: 'Project Manager',
     link: '/team-details-light'
   },
   {
     id: 21,
-    image: team16,
-    name: 'Sophia',
-    position: 'Developer',
+    image: team9About,
+    name: 'Sophia Lewis',
+    position: 'QA Engineer',
     link: '/team-details-light'
   },
   {
     id: 22,
-    image: team17,
-    name: 'Emma',
-    position: 'Developer',
+    image: team10About,
+    name: 'Noah Lee',
+    position: 'DevOps Engineer',
     link: '/team-details-light'
   }
   //about us inner page team data end

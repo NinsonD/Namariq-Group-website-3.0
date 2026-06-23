@@ -1,35 +1,30 @@
 import { ProductDT } from "@/types/product.d-t";
-import { EyeIcon } from "@/svg/EyeIcons";
 import Image from "next/image";
 import Link from "next/link";
 
 // Reusable Product Card Component
+const ecommerceUrl = 'https://namariqgroup.ae/category/water-pumps';
+
 const SingleProductCard = ({ product }: { product: ProductDT }) => {
     return (
         <div className="tp-product-item mb-30">
             <div className="tp-product-item-thumb">
-                <Link href={product.link}>
+                <Link href={ecommerceUrl}>
                     <Image style={{ width: "100%", height: "auto" }} src={product.image} alt={product.alt} className="w-100" />
                 </Link>
 
-                <div className="tp-product-quick-view-wrapper">
-                    <button className="tp-quick-view-btn" data-bs-toggle="modal" data-bs-target="#producQuickViewModal">
-                        <EyeIcon />
-                    </button>
-                </div>
                 <div className="tp-product-item-btn">
-                    <button className="tp-action-btn" type="button">
-                        Add to cart
-                    </button>
+                    <Link className="tp-action-btn text-center" href={ecommerceUrl}>
+                        Shop Now
+                    </Link>
                 </div>
             </div>
-            <div className="tp-product-item-content d-flex justify-content-between align-content-center">
+            <div className="tp-product-item-content d-flex align-items-center">
                 <h4 className="tp-product-item-title">
-                    <Link className="tp-line-black" href={product.link}>
+                    <Link className="tp-line-black" href={ecommerceUrl}>
                         {product.title}
                     </Link>
                 </h4>
-                <span className="tp-product-item-price">${product.price}</span>
             </div>
         </div>
 

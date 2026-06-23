@@ -288,6 +288,24 @@
         }
     }
 }
+
+.inner-footer-quick-links{
+    & > ul{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+    }
+    & > ul > li{
+        margin: 0 !important;
+    }
+    & > ul > li > a{
+        margin-bottom: 0 !important;
+        white-space: nowrap;
+    }
+}
 .des-footer{
     &-bg{
         padding: 45px 50px;

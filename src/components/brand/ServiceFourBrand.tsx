@@ -1,60 +1,37 @@
+"use client";
 
-"use client"
-import { brandMarqueeSwiperParams } from '@/constants/swiper';
-import { Swiper, SwiperSlide } from "swiper/react";
+import { servicePageTextSliderItems } from '@/data/servicePageData';
+import { text_swiper_params } from '@/constants/swiper';
+import { Swiper, SwiperSlide } from 'swiper/react';
 
 const ServiceFourBrand = () => {
-    const brandItems = [
-        "Creative agency",
-        "Website marketing",
-        "Digital marketing",
-        "Product marketing",
-        "Research marketing",
-        "Website marketing",
-        "Lifetime Update",
-        "Brand identity design",
-        "UX/UI design services",
-        "Video production",
-        "Motion graphics",
-        "Copywriting services"
-    ];
+  return (
+    <div className="tp-brand-area pt-160 pb-200">
+      <div className="tp-brand-wrapper tp-service-4-brand-primary z-index-1">
+        <Swiper className="tp-brand-active fix slide-transtion" {...text_swiper_params}>
+          {servicePageTextSliderItems.map((item, index) => (
+            <SwiperSlide key={`service-text-slider-${index}`}>
+              <div className="tp-brand-item">
+                <span className="tp-brand-title">{item}</span>
+              </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
 
-    return (
-        <div className="tp-brand-area pt-160 pb-200">
-            {/* First Brand Slider */}
-            <div className="tp-brand-wrapper green-regular-bg z-index-1">
-                <Swiper
-                    {...brandMarqueeSwiperParams}
-                    className="tp-brand-active fix"
-                >
-                    {brandItems.map((item, index) => (
-                        <SwiperSlide key={`first-${index}`}>
-                            <div className="tp-brand-item">
-                                <span className="tp-brand-title">{item}</span>
-                            </div>
-                        </SwiperSlide>
-                    ))}
-                </Swiper>
-            </div>
-
-            {/* Second Brand Slider (RTL) */}
-            <div className="tp-brand-wrapper tp-brand-style-2" style={{ backgroundColor: "#fff" }}>
-                <Swiper
-                    {...brandMarqueeSwiperParams}
-                    className="tp-brand-active fix"
-                    dir="rtl"
-                >
-                    {brandItems.map((item, index) => (
-                        <SwiperSlide key={`second-${index}`}>
-                            <div className="tp-brand-item text-color">
-                                <span className="tp-brand-title">{item}</span>
-                            </div>
-                        </SwiperSlide>
-                    ))}
-                </Swiper>
-            </div>
-        </div>
-    );
+      <div className="tp-brand-wrapper tp-brand-style-2" data-bg-color="#fff">
+        <Swiper className="tp-brand-active fix slide-transtion" dir="rtl" {...text_swiper_params}>
+          {servicePageTextSliderItems.map((item, index) => (
+            <SwiperSlide key={`service-text-slider-rtl-${index}`}>
+              <div className="tp-brand-item text-color">
+                <span className="tp-brand-title">{item}</span>
+              </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
+    </div>
+  );
 };
 
 export default ServiceFourBrand;

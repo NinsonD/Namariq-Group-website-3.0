@@ -1,14 +1,15 @@
-import ModernProductRelatedArea from '@/components/product/ModernProductRelatedArea';
 import CursorAndBackgroundProvider from '@/components/provider/CustomCursorProvider';
 import ShopModernSubscribePopup from '@/components/Popup/ShopModernSubscribePopup';
 import ShopModernTestimonial from '@/components/testimonial/ShopModernTestimonial';
 import ShopModernTextSlider from '@/components/text-slider/ShopModernTextSlider';
 import ShopModernNewsletter from '@/components/newsletter/ShopModernNewsletter';
 import ProductQuickViewModal from '@/components/modals/ProductQuickViewModal';
+import ShopRecentWorksArea from '@/components/project/ShopRecentWorksArea';
 import ScrollSmoothProvider from '@/components/provider/ScrollSmoothProvider';
 import AnimationWrapper from '@/components/shared/Animation/AnimationWrapper';
 import ShopWithSliderHero from '@/components/hero-banner/ShopWithSliderHero';
 import ShopModernInstagram from '@/components/instagram/ShopModernInstagram';
+import ServiceBrandStrip from '@/components/brand/ServiceBrandStrip';
 import ShopModernProductTwo from '@/components/product/ShopModernProductTwo';
 import ShopModernFeature from '@/components/features/ShopModernFeature';
 import ShopModernBanner from '@/components/banner/ShopModernBanner';
@@ -17,8 +18,8 @@ import ShopModernHeader from '@/layouts/headers/ShopModernHeader';
 import ShopModernAbout from '@/components/about/ShopModernAbout';
 import CartOffcanvas from '@/components/offcanvas/CartOffcanvas';
 import BackToTop from '@/components/shared/BackToTop/BackToTop';
-import ShopCategory from '@/components/category/ShopCategory';
 import SearchArea from '@/components/search-area/SearchArea';
+import ShopCategory from '@/components/category/ShopCategory';
 
 const ShopWithSliderMain = () => {
     return (
@@ -43,15 +44,16 @@ const ShopWithSliderMain = () => {
                             <main>
                                 <ShopWithSliderHero />
                                 <ShopModernTextSlider varientClass='' />
-                                <ShopCategory />
-                                <ModernProductRelatedArea spacingCls='pt-40' />
                                 <ShopModernAbout />
+                                <ShopCategory />
+                                <ShopRecentWorksArea />
                                 <ShopModernProductTwo />
                                 <ShopModernBanner />
                                 <ShopModernNewsletter />
                                 <ShopModernTestimonial />
-                                <ShopModernFeature />
                                 <ShopModernInstagram />
+                                <ShopModernFeature />
+                                <ServiceBrandStrip durationSeconds={38} />
                             </main>
                             <ShopModernFooter />
                         </div>

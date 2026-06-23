@@ -6,6 +6,97 @@
 @import 'slick-carousel/slick/slick.css';
 @import 'slick-carousel/slick/slick-theme.css';
 
+:root {
+  --tp-brand-primary: #f04d2a;
+  --tp-brand-secondary: #00498e;
+  --tp-brand-neutral: #9b9a9f;
+
+  --tp-common-red: var(--tp-brand-primary);
+  --tp-common-red-2: var(--tp-brand-primary);
+  --tp-common-red-3: var(--tp-brand-primary);
+  --tp-common-blue: var(--tp-brand-secondary);
+  --tp-theme-primary: var(--tp-brand-primary);
+  --tp-theme-secondary: var(--tp-brand-secondary);
+}
+
+::selection {
+  color: var(--tp-common-white);
+  background-color: var(--tp-brand-secondary);
+}
+
+/* Shared Al Namariq navigation palette */
+.tp-header-shop-wrap,
+.tp-header-inner-style {
+  border-color: rgba(155, 154, 159, 0.45);
+}
+
+.tp-header-shop-wrap .tp-header-shop-menu > nav > ul > li > a,
+.tp-header-inner-style .tp-header-menu > nav > ul > li > a {
+  transition: color 0.3s ease;
+}
+
+.tp-header-shop-wrap .tp-header-shop-menu > nav > ul > li:hover > a,
+.tp-header-shop-wrap .tp-header-shop-menu > nav > ul > li.active > a,
+.tp-header-inner-style .tp-header-menu > nav > ul > li:hover > a,
+.tp-header-inner-style .tp-header-menu > nav > ul > li.active > a {
+  color: var(--tp-brand-primary) !important;
+}
+
+.tp-header-inner-style .tp-header-menu > nav > ul > li > a,
+.tp-header-shop-wrap.header-sticky .tp-header-shop-menu > nav > ul > li > a {
+  color: var(--tp-brand-secondary);
+}
+
+.tp-header-shop-wrap.shop-white-header.header-sticky.sticky-white-bg {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(155, 154, 159, 0.45);
+}
+
+.tp-header-shop-wrap.shop-white-header.header-sticky .tp-header-shop-menu > nav > ul > li > a {
+  color: var(--tp-brand-secondary) !important;
+  border-color: rgba(155, 154, 159, 0.38);
+}
+
+.tp-header-shop-wrap.shop-white-header.header-sticky .tp-header-shop-menu > nav > ul > li:hover > a,
+.tp-header-shop-wrap.shop-white-header.header-sticky .tp-header-shop-menu > nav > ul > li.active > a {
+  color: var(--tp-brand-primary) !important;
+}
+
+.tp-header-shop-wrap .tp-header-shop-menu > nav > ul > li > a,
+.tp-header-shop-wrap .tp-header-shop-action > ul > li,
+.tp-header-inner-style .tp-header-menu > nav > ul > li > a {
+  border-color: rgba(155, 154, 159, 0.38);
+}
+
+.tp-header-shop-wrap .tp-header-shop-action > ul > li:last-child {
+  background-color: var(--tp-brand-primary);
+  transition: background-color 0.3s ease;
+}
+
+.tp-header-shop-wrap .tp-header-shop-action > ul > li:last-child:hover {
+  background-color: var(--tp-brand-secondary);
+}
+
+.tp-header-shop-wrap .tp-header-shop-action > ul > li:last-child > a,
+.tp-header-shop-wrap.header-sticky .tp-header-shop-action > ul > li:last-child > a {
+  color: var(--tp-common-white);
+}
+
+.tp-header-dropdown nav ul li .tp-submenu,
+.tp-header-dropdown .tp-megamenu-wrapper {
+  border-color: rgba(155, 154, 159, 0.38);
+}
+
+.tp-header-dropdown nav ul li .tp-submenu li a,
+.tp-megamenu-list ul li a {
+  color: var(--tp-brand-secondary);
+}
+
+.tp-header-dropdown nav ul li .tp-submenu li:hover > a,
+.tp-megamenu-list ul li a:hover {
+  color: var(--tp-brand-primary);
+}
+
 /* Video modal style */
 .video-modal-overlay {
   position: fixed;

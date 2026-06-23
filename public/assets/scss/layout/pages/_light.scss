@@ -3509,6 +3509,33 @@
         background-color: var(--tp-common-black);
     }
 
+    & .tp-header-inner-style .tp-header-shop-now-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0 24px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1;
+        color: var(--tp-common-white);
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        border: 1px solid var(--tp-brand-primary);
+        background-color: var(--tp-brand-primary);
+        box-shadow: 0 10px 24px rgba(240, 77, 42, 0.24);
+        transition: all 0.3s ease;
+        white-space: nowrap;
+    }
+
+    & .tp-header-inner-style .tp-header-shop-now-link:hover {
+        color: var(--tp-common-white);
+        background-color: var(--tp-brand-secondary);
+        border-color: var(--tp-brand-secondary);
+        box-shadow: 0 10px 24px rgba(0, 73, 142, 0.22);
+    }
+
     & .brand-subtitle-color .tp-section-subtitle-clash.color-red {
         color: var(--tp-common-red);
     }

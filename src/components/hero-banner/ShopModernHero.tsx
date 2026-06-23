@@ -13,7 +13,7 @@ const ShopModernHero = () => {
 
     return (
         <div className="tp-hero-shop-area pt-120 p-relative fix" style={{ backgroundColor: "#E8E0D4" }}>
-            <h1 className="tp-hero-shop-title tp-char-animation">zonspace</h1>
+            <h1 className="tp-hero-shop-title tp-char-animation">al namariq</h1>
             <div className="container container-1830">
                 <div className="tp-hero-shop-slider-main">
 

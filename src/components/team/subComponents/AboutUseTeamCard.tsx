@@ -9,18 +9,16 @@ interface TeamMemberCardProps {
 
 const AboutUseTeamCard: React.FC<TeamMemberCardProps> = ({ member }) => {
     return (
-        <div key={`team-member-${member.id}`} className="swiper-slide">
-            <div className="tp-team-item">
-                <div className="tp-team-item-thumb">
-                    <Link href={member.link}>
-                        <Image style={{ width: "100%", height: "auto" }} src={member.image} alt={member.name} />
-                    </Link>
-                    <div className="studio-team-content text-center">
-                        <h4 className="studio-team-title-sm">
-                            <Link href={member.link}>{member.name}</Link>
-                        </h4>
-                        <span>{member.position}</span>
-                    </div>
+        <div className="tp-team-item">
+            <div className="tp-team-item-thumb">
+                <Link href={member.link}>
+                    <Image style={{ width: "100%", height: "auto" }} src={member.image} alt={member.name} />
+                </Link>
+                <div className="studio-team-content text-center">
+                    <h4 className="studio-team-title-sm">
+                        <Link href={member.link}>{member.name}</Link>
+                    </h4>
+                    <span>{member.position}</span>
                 </div>
             </div>
         </div>

@@ -1,4 +1,4 @@
-import cat1 from '../../public/assets/img/shop-home/category/cat-1.jpg';
+import cat1 from '../../public/assets/img/shop-home/category/cat-1.png';
 import cat2 from '../../public/assets/img/shop-home/category/cat-2.jpg';
 import cat3 from '../../public/assets/img/shop-home/category/cat-3.jpg';
 import cat4 from '../../public/assets/img/shop-home/category/cat-4.jpg';

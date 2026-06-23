@@ -12,7 +12,7 @@ import product11 from "../../public/assets/img/product/shop/shop-thumb-7.png"
 import product12 from "../../public/assets/img/product/shop/shop-thumb-8.png"
 import product13 from "../../public/assets/img/product/shop/shop-thumb-9.png"
 import product14 from "../../public/assets/img/product/shop/shop-thumb-10.png"
-import product15 from "../../public/assets/img/product/shop/shop-thumb-11.png"
+import product15 from "../../public/assets/img/product/shop/shop-thumb-11.png" 
 import product16 from "../../public/assets/img/product/shop/shop-thumb-12.png"
 import { ProductDT } from "@/types/product.d-t";
 //cart mini product image
@@ -24,7 +24,7 @@ export const productData: ProductDT[] = [
   //shop modern product data
   {
     id: 1,
-    title: 'Plush White Chair',
+    title: 'Single Stage Pumps',
     price: 520,
     quantity: 0,
     image: product1,
@@ -34,7 +34,7 @@ export const productData: ProductDT[] = [
   },
   {
     id: 2,
-    title: 'Tripod table lamp',
+    title: 'Multi Stage Pumps',
     price: 344,
     quantity: 0,
     image: product2,
@@ -44,7 +44,7 @@ export const productData: ProductDT[] = [
   },
   {
     id: 3,
-    title: 'Hexagonal table',
+    title: 'Circulation Pumps',
     price: 450,
     quantity: 0,
     image: product3,
@@ -54,7 +54,7 @@ export const productData: ProductDT[] = [
   },
   {
     id: 4,
-    title: 'Designer Glass Table',
+    title: 'Submerisible Pumps',
     price: 220,
     quantity: 0,
     image: product4,
@@ -66,81 +66,81 @@ export const productData: ProductDT[] = [
   //shop modern product two data
   {
     id: 5,
-    title: 'Plush White Chair',
+    title: 'Single Stage Pumps',
     price: 520,
     quantity: 0,
     image: product5,
-    alt: 'Plush White Chair',
+    alt: 'Single Stage Pumps',
     delay: '.3',
     link: "/shop-details",
   },
   {
     id: 6,
-    title: 'Designer Glass Table',
+    title: 'Multi Stage Pumps',
     price: 344,
     quantity: 0,
     image: product6,
-    alt: 'Designer Glass Table',
+    alt: 'Multi Stage Pumps',
     delay: '.5',
     link: "/shop-details",
   },
   {
     id: 7,
-    title: 'Woven Chair',
+    title: 'Circulation Pumps',
     price: 450,
     quantity: 0,
     image: product7,
-    alt: 'Woven Chair',
+    alt: 'Circulation Pumps',
     delay: '.7',
     link: "/shop-details",
   },
   {
     id: 8,
-    title: 'Paxous Chair',
+    title: 'Submerisible Pumps',
     price: 220,
     quantity: 0,
     image: product8,
-    alt: 'Paxous Chair',
+    alt: 'Submerisible Pumps',
     delay: '.8',
     link: "/shop-details",
   },
   {
     id: 9,
-    title: 'Plush White Chair',
+    title: 'Transfer Pump Set',
     price: 520,
     quantity: 0,
     image: product9,
-    alt: 'Plush White Chair',
+    alt: 'Transfer Pump Set',
     delay: '.3',
     link: "/shop-details",
   },
   {
     id: 10,
-    title: 'Tripod table lamp',
+    title: 'Booster Pump Set',
     price: 344,
     quantity: 0,
     image: product10,
-    alt: 'Tripod table lamp',
+    alt: 'Booster Pump Set',
     delay: '.5',
     link: "/shop-details",
   },
   {
     id: 11,
-    title: 'Hexagonal table',
+    title: 'Pressure Controls',
     price: 450,
     quantity: 0,
     image: product11,
-    alt: 'Hexagonal table',
+    alt: 'Pressure Controls',
     delay: '.7',
     link: "/shop-details",
   },
   {
     id: 12,
-    title: 'Designer Glass Table',
+    title: 'Pressure Vessels',
     price: 220,
     quantity: 0,
     image: product12,
-    alt: 'Designer Glass Table',
+    alt: 'Pressure Vessels',
     delay: '.8',
     link: "/shop-details",
   },
@@ -184,7 +184,7 @@ export const productData: ProductDT[] = [
   //shop modern product two data end
   {
     id: 17,
-    title: "Woven Chair",
+    title: "SingleStage Water Pumps",
     price: 120.00,
     quantity: 2,
     image: product17,
@@ -193,7 +193,7 @@ export const productData: ProductDT[] = [
   },
   {
     id: 18,
-    title: "Paxous Chair",
+    title: "MultiStage Water Pumps",
     price: 120.00,
     quantity: 2,
     image: product18,

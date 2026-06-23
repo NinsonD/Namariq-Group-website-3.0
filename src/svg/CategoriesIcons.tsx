@@ -35,6 +35,46 @@ export const UrbanIcon = () => {
         </>
     );
 };
+
+export const BuildingMaterialsLogo = () => (
+    <svg width="60" height="48" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="10" width="52" height="32" rx="6" stroke="currentColor" strokeWidth="2" />
+        <path d="M4 22H56M4 34H56M19 10V42M37 10V42" stroke="currentColor" strokeWidth="2" />
+    </svg>
+);
+
+export const SkylineDecorLogo = () => (
+    <svg width="60" height="48" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 28L30 8L50 28V40H10V28Z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+        <path d="M20 40H40" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        <path d="M24 28L30 22L36 28" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+);
+
+export const InsulationLogo = () => (
+    <svg width="60" height="48" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M30 2L54 12V28C54 38 39 46 30 46C21 46 6 38 6 28V12L30 2Z" stroke="currentColor" strokeWidth="2" fill="none" />
+        <path d="M20 22C24 26 28 22 32 26C36 30 40 26 44 30" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+);
+
+export const PumpLogo = () => (
+    <svg width="60" height="48" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M30 6C36 16 46 24 30 42C14 24 24 16 30 6Z" stroke="currentColor" strokeWidth="2" fill="none" />
+        <circle cx="30" cy="30" r="8" stroke="currentColor" strokeWidth="2" fill="none" />
+        <path d="M30 22V18M30 42V38M22 30H18M42 30H38" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+);
+
+export const ITSolutionLogo = () => (
+    <svg width="60" height="48" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="16" cy="16" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
+        <circle cx="44" cy="16" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
+        <circle cx="30" cy="34" r="6" stroke="currentColor" strokeWidth="2" fill="none" />
+        <path d="M22 20L28 30M38 20L32 30" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+);
+
 export const SofasIcon = () => {
     return (
         <>

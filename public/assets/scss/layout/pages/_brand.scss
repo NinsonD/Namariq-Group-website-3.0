@@ -128,6 +128,80 @@
         margin: 0px -20px;
     }
 }
+.shop-brand{
+    &-area{
+        padding: 30px 0 20px;
+        background-color: #F4F0EA;
+    }
+    &-active{
+        & .swiper-slide{
+            width: 310px;
+            @media #{$xs}{
+                width: 250px;
+            }
+        }
+        & .swiper-wrapper{
+            align-items: center;
+        }
+        & .dgm-brand-item{
+            height: 145px;
+            padding: 12px 18px;
+            margin: 0;
+            overflow: hidden;
+            border: 1px solid rgba(77, 61, 48, 0.10);
+            background-color: var(--tp-common-white);
+            @media #{$xs}{
+                height: 120px;
+                padding: 10px 14px;
+            }
+            & img{
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                transform: scale(1.22);
+            }
+        }
+    }
+    &-marquee{
+        overflow: hidden;
+        &-track{
+            display: flex;
+            width: max-content;
+            will-change: transform;
+            animation: shop-brand-marquee var(--shop-brand-duration, 55s) linear infinite;
+        }
+        &-group{
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            gap: 30px;
+            padding-right: 30px;
+        }
+        &-item{
+            width: 310px;
+            flex: 0 0 310px;
+            @media #{$xs}{
+                width: 250px;
+                flex-basis: 250px;
+            }
+        }
+    }
+}
+
+@keyframes shop-brand-marquee {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+    to {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .shop-brand-marquee-track {
+        animation-play-state: paused;
+    }
+}
 .creative-brand{
     &-area{
         @media #{$md,$xs}{
@@ -385,7 +459,7 @@
     -webkit-transition-timing-function: linear;
     transition-timing-function: linear;
 }
-  
+
 .cr-brand{
     &-heading{
         & p{

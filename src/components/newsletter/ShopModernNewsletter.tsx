@@ -1,9 +1,8 @@
-import newsLette1 from '../../../public/assets/img/shop-home/newsletter/news-2.jpg';
-import newsLetter2 from '../../../public/assets/img/shop-home/newsletter/news-1.jpg';
-import newsLetter3 from '../../../public/assets/img/shop-home/newsletter/news-3.jpg';
-import newsLetter4 from '../../../public/assets/img/shop-home/newsletter/news-4.jpg';
+import newsLette1 from '../../../public/assets/img/shop-home/newsletter/news-2.png';
+import newsLetter2 from '../../../public/assets/img/shop-home/newsletter/news-1.png';
+import newsLetter3 from '../../../public/assets/img/shop-home/newsletter/news-3.png';
+import newsLetter4 from '../../../public/assets/img/shop-home/newsletter/news-4.png';
 import Image from 'next/image';
-import React from 'react';
 import Link from 'next/link';
 
 const ShopModernNewsletter = () => {
@@ -22,15 +21,13 @@ const ShopModernNewsletter = () => {
                                 <Image style={{ width: "auto", height: "auto" }} data-speed="1.3" src={newsLetter2} alt="NewsLetter" />
                             </div>
                             <div className="tp-shop-newsletter-content z-index-1 text-center">
-                                <h4 className="tp-shop-section-title fs-100 mb-20">NEWSLETTER</h4>
-                                <span>-10% OFF YOUR 1ST <br /> ORDER</span>
+                                <h4 className="tp-shop-section-title fs-100 mb-20">AL NAMARIQ BUILDING MATERIALS</h4>
+                                <span>Quality Materials. Reliable Supply. Trusted Support.</span>
                                 <p>
-                                    Sign up for our newsletter to find out all about us, our news,
-                                    our offers... {`We're`} not too chatty and {`we'll`} protect your email
-                                    like the apple of our eye.
+                                    Your one-stop destination for gypsum systems, Acoustic materials, ceiling solutions, construction accessories, and interior finishing products. Serving contractors, developers, and construction professionals throughout the UAE.
                                 </p>
                                 <div className="tp-shop-newsletter-btn">
-                                    <Link className="tp-checkout-btn btn-plr text-uppercase" href="#">Subscribe</Link>
+                                    <Link className="tp-checkout-btn btn-plr text-uppercase" href="#">Explore Division</Link>
                                 </div>
                             </div>
                         </div>

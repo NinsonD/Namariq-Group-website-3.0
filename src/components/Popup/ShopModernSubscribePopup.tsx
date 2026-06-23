@@ -1,8 +1,9 @@
 "use client"
-import popupImg from '../../../public/assets/img/shop-home/newsletter/window-popup.jpg';
+import popupImg from '../../../public/assets/img/shop-home/newsletter/window-popup.png';
 import logo from '../../../public/assets/img/logo/logo-shop.png';
 import React, { useEffect } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const ShopModernSubscribePopup = () => {
   const [showPopup, setShowPopup] = React.useState(false);
@@ -40,14 +41,11 @@ const ShopModernSubscribePopup = () => {
           <div className="tp-shop-popup-text">
             <h4>Save 15%</h4>
             <p>ON TODAYS ORDER</p>
-            <span>SIGN UP BELOW FOR DISCOUNT CODE</span>
+            <span>VISIT OUR ONLINE STORE</span>
           </div>
-          <form action="#">
-            <div className="tp-shop-popup-inputbox">
-              <input type="text" placeholder="Email Address" />
-              <button className="tp-btn-black-square w-100" type="submit">Subscribe</button>
-            </div>
-          </form>
+          <Link href="https://namariqgroup.ae/" className="tp-btn-black-square w-100" style={{ display: 'inline-block' }}>
+            SHOP NOW
+          </Link>
         </div>
       </div>
     </div>

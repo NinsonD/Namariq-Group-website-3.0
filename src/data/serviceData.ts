@@ -106,7 +106,7 @@ const servicesData: servicesDT[] = [
     },
     {
         id: 10,
-        title: "Carewell Clinics",
+        title: "Water Pump Solutions",
         link: "/service-details-light",
     },
     {

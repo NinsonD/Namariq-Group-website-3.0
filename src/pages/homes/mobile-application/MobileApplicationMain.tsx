@@ -39,7 +39,7 @@ const MobileApplicationMain = () => {
                                 <MobileApplicationReview />
                                 <MobileApplicationStack />
                                 <MobileApplicationBenefit />
-                                <MobileApplicationPrice />
+                                {/* <MobileApplicationPrice /> */}
                                 <MobileApplicationTestimonial />
                                 <MobileApplicationFaq />
                                 <MobileApplicationCta />

@@ -12,10 +12,10 @@ const ModernProductRelatedArea = ({ spacingCls = "pt-100" }) => {
                     <div className="col-xl-8">
                         <div className="tp-shop-category-title-box mb-50 text-center">
                             <span className="tp-shop-section-subtitle mb-10 tp_fade_anim" data-delay=".3">
-                                [HOT]
+                                [skyline décor]
                             </span>
                             <h4 className="tp-shop-section-title tp_fade_anim" data-delay=".5">
-                                Trending This Season
+                                OUR RECENT WORKS
                             </h4>
                         </div>
                     </div>

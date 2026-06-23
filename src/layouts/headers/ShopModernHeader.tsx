@@ -15,11 +15,7 @@ interface ShopModernHeaderProps {
 
 const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", useWhiteLogo = false }) => {
     const [openOffCanvas, setOpenOffCanvas] = useState(false);
-    const [isLangMenuOpen, setIsLangMenuOpen] = useState(false);
     const isSticky = useStickyHeader(20);
-
-    // Handlers
-    const toggleLangMenu = () => setIsLangMenuOpen(prev => !prev);
 
     return (
         <>
@@ -29,7 +25,7 @@ const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", 
                     >
                         <div className="row align-items-center">
                             {/* Navigation Menu */}
-                            <div className="col-xxl-6 col-xl-7 d-none d-xl-block">
+                            <div className="col-xl-5 d-none d-xl-block">
                                 <div className="tp-header-shop-menu tp-header-dropdown dropdown-white-bg">
                                     <nav className="tp-mobile-menu-active">
                                         <NavMenus />
@@ -38,7 +34,7 @@ const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", 
                             </div>
 
                             {/* Logo */}
-                            <div className="col-xxl-2 col-xl-2 col-lg-6 col-md-6 col-6">
+                            <div className="col-xl-2 col-lg-6 col-md-6 col-6">
                                 <div className="tp-header-shop-logo text-xl-center">
                                     <Link href="/shop-with-slider-light">
                                         {useWhiteLogo ? (
@@ -54,46 +50,11 @@ const ShopModernHeader: React.FC<ShopModernHeaderProps> = ({ variantClass = "", 
                             </div>
 
                             {/* Header Actions */}
-                            <div className="col-xxl-4 col-xl-3 col-lg-6 col-md-6 col-6">
+                            <div className="col-xl-5 col-lg-6 col-md-6 col-6">
                                 <div className="tp-header-shop-right d-flex align-items-center justify-content-end">
                                     <div className="tp-header-shop-action">
                                         <ul>
-                                            {/* Search Button */}
-                                            {/* Language Selector */}
                                             <li>
-                                                <div className="tp-header-shop-lang d-none d-xl-block">
-                                                    <button
-                                                        id="header-lang-toggle"
-                                                        onClick={toggleLangMenu}
-                                                        aria-expanded={isLangMenuOpen}
-                                                        aria-label="Language selector"
-                                                    >
-                                                        <span>En</span>{" "}
-                                                        <span className={`lang-toggle-icon ${isLangMenuOpen ? 'open' : ''}`}>
-                                                            <svg
-                                                                width="10"
-                                                                height="6"
-                                                                viewBox="0 0 10 6"
-                                                                fill="none"
-                                                                xmlns="http://www.w3.org/2000/svg"
-                                                            >
-                                                                <path
-                                                                    d="M1 1L5 5L9 1"
-                                                                    stroke="currentColor"
-                                                                    strokeLinecap="round"
-                                                                    strokeLinejoin="round"
-                                                                />
-                                                            </svg>
-                                                        </span>
-                                                    </button>
-
-                                                    {/* Language Dropdown */}
-
-                                                    <ul className={`header-lang-submenu ${isLangMenuOpen ? 'open' : ''}`}>
-
-                                                    </ul>
-                                                </div>
-
                                                 {/* Mobile Menu Toggle */}
                                                 <div className="tp-header-10-offcanvas d-xl-none">
                                                     <div className="tp-header-bar">

@@ -3,6 +3,7 @@ import headerMenuData from "@/data/header-menu/menuData";
 import ThemeLink from "@/components/ThemeLink";
 import { MenuItem, Submenu } from "@/types/menu-d-t";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -12,7 +13,20 @@ interface NavMenusProps {
 
 export default function NavMenus({ menuData }: NavMenusProps) {
   const menus = menuData || headerMenuData;
-  const [hoveredMenu, setHoveredMenu] = useState<number | null>(menus[0]?.id || null);
+  const [hoveredMenu, setHoveredMenu] = useState<number | null>(null);
+  const pathname = usePathname();
+
+  const isMenuActive = (menu: MenuItem) => {
+    if (menu.link && menu.link !== "#" && pathname === menu.link) {
+      return true;
+    }
+
+    if (menu.submenus?.some((submenu) => submenu.link && pathname === submenu.link)) {
+      return true;
+    }
+
+    return false;
+  };
 
   // Renders nested submenus
   const renderSubmenu = (submenus: Submenu[] = []) => {
@@ -53,9 +67,9 @@ export default function NavMenus({ menuData }: NavMenusProps) {
       {menus.map((menu) => {
         const hasDropdown = !!(menu.megaMenu || menu.smallMenu || menu.mediumMenu || menu.submenus?.length);
         return (
-          <li
+        <li
             key={menu.id}
-            className={`${hasDropdown ? 'has-dropdown' : ''} ${menu.megaMenu || menu.smallMenu || menu.mediumMenu ? "p-static" : ""} ${hoveredMenu === menu.id ? 'active' : ''}`}
+            className={`${hasDropdown ? 'has-dropdown' : ''} ${menu.megaMenu || menu.smallMenu || menu.mediumMenu ? "p-static" : ""} ${hoveredMenu === menu.id || isMenuActive(menu) ? 'active' : ''}`}
             onMouseEnter={() => setHoveredMenu(menu.id)}
             onMouseLeave={() => setHoveredMenu(null)}
           >

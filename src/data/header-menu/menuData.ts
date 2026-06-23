@@ -4,7 +4,7 @@ const headerMenuData: MenuItem[] = [
   {
     id: 1,
     title: "Home",
-    link: "/shop-with-slider-light",
+    link: "/",
     active: true
   },
   {
@@ -31,7 +31,7 @@ const headerMenuData: MenuItem[] = [
   {
     id: 5,
     title: "Contact Us",
-    link: "/contact-us-light"
+    link: "/contact"
   }
 ];
 
